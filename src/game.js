@@ -82,7 +82,7 @@
     return true;
   }
 
-  function save(s) { localStorage.setItem(C.saveKey, JSON.stringify(s)); }
+  function save(s) { try { localStorage.setItem(C.saveKey, JSON.stringify(s)); } catch (e) {} }
 
   function load() {
     try {
