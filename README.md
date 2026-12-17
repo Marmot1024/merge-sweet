@@ -22,6 +22,10 @@
 1. 第二条物品链（例如饮品），以及需要两条链物品的**套餐订单**。
 2. **离线收益**：再次打开游戏时，按离开的时长补发体力，并给出提示。
 
+## 运行
+
+双击 `index.html` 即可玩。参数在 `config/game.js`。
+
 ## 原型
 
 雏形文件：[prototype/model.html](prototype/model.html)
