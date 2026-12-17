@@ -24,7 +24,7 @@
 
 ## 运行
 
-双击 `index.html` 即可玩。参数在 `config/game.js`。
+双击 `index.html` 即可玩。参数在 `index.html` 里的 `window.CONFIG` 块。
 
 ## 原型
 
